@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Koszulki z nadrukiem i własnym projektem | Arsej Kałuszyn</title>
+<meta name="description" content="Koszulki z nadrukiem z Kałuszyna: gotowe wzory albo Twoja własna grafika. Bawełna 190 g, trwały nadruk, zamówienie online. Arsej, ul. Zamojska 1.">
+<link rel="canonical" href="https://arsej.pl/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Arsej","url":"https://arsej.pl/","telephone":"+48733003567","email":"info@arsej.pl","address":{"@type":"PostalAddress","streetAddress":"ul. Zamojska 1","postalCode":"05-310","addressLocality":"Kałuszyn","addressCountry":"PL"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"14:00"}]}</script>
+<link rel="preload" href="fonts/archivo-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-m-720.webp" media="(max-width: 760px)" imagesrcset="img/hero-m-720.webp 720w, img/hero-m-1080.webp 1080w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-1920.webp" media="(min-width: 761px)" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2600.webp 2600w" imagesizes="100vw" fetchpriority="high">
+<style>
+@font-face{font-family:"Archivo";src:url(fonts/archivo-rdzen.woff2) format("woff2");font-weight:400 800;font-stretch:75% 100%;font-display:swap;unicode-range:U+0000-00FF}
+@font-face{font-family:"Archivo";src:url(fonts/archivo-pl.woff2) format("woff2");font-weight:400 800;font-stretch:75% 100%;font-display:swap;unicode-range:U+0100-017F,U+2013-201E}
+:root{--ink:#111214;--bialy:#fff;--szary:#F0F2F5;--linia:#DADDE2;--tekst:#3A3D42;--magenta:#E4007C;--magenta-ciemna:#B80064;--cyan:#009FE3;--zolty:#FFE500;--max:1240px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--bialy)}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+h1,h2,h3{font-stretch:78%;font-weight:800;line-height:1.02;letter-spacing:-.01em;margin:0}
+h2{font-size:clamp(34px,5vw,62px)}
+h3{font-size:24px;line-height:1.15}
+p{margin:0 0 1em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:52px;padding:0 26px;font:700 17px/1 "Archivo",sans-serif;text-decoration:none;border:2px solid transparent;border-radius:0;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn-m{background:var(--magenta);color:#fff}
+.btn-m:hover{background:var(--magenta-ciemna)}
+.btn-o{border-color:#fff;color:#fff;background:transparent}
+.btn-o:hover{background:#fff;color:var(--ink)}
+.btn-c{background:var(--ink);color:#fff}
+.btn-c:hover{background:var(--magenta)}
+
+/* znak pasowania - motyw marki */
+.reg{width:22px;height:22px;flex:none}
+.pasek{display:flex;height:8px}
+.pasek i{flex:1}
+.pasek i:nth-child(1){background:var(--cyan)}.pasek i:nth-child(2){background:var(--magenta)}.pasek i:nth-child(3){background:var(--zolty)}.pasek i:nth-child(4){background:var(--ink)}
+
+/* nagłówek */
+.top{position:absolute;inset:0 0 auto 0;z-index:20;color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-stretch:78%;font-size:34px;letter-spacing:-.02em;line-height:1}
+.logo .reg{width:24px;height:24px}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a{text-decoration:none;font-weight:600;font-size:16px}
+.nav a:hover{color:var(--zolty)}
+.tel{display:flex;align-items:center;gap:8px;font-weight:700;text-decoration:none;font-size:16px}
+.tel svg,.kosz svg{width:20px;height:20px}
+.kosz{position:relative;display:flex;align-items:center;text-decoration:none}
+.kosz b{position:absolute;top:-8px;right:-10px;background:var(--magenta);color:#fff;font-size:11px;min-width:18px;height:18px;border-radius:9px;display:grid;place-items:center;padding:0 4px}
+.burger{display:none;background:none;border:0;color:#fff;width:44px;height:44px;padding:10px;cursor:pointer}
+.burger span{display:block;height:2px;background:currentColor;margin:6px 0}
+
+/* pierwszy ekran */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;color:#fff;background:#2a1e18;overflow:hidden}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero picture img{object-position:50% 40%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,12,.84) 0%,rgba(10,10,12,.55) 40%,rgba(10,10,12,0) 72%),linear-gradient(0deg,rgba(10,10,12,.5),rgba(10,10,12,0) 38%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:120px;padding-bottom:clamp(48px,9vh,110px)}
+.hero h1{font-size:clamp(40px,6.4vw,96px);max-width:12.5em}
+.hero h1 em{font-style:normal;color:var(--zolty)}
+.hero .lead{font-size:clamp(17px,1.5vw,21px);max-width:34em;margin:22px 0 30px;color:#ECEDEF}
+.hero .akcje{display:flex;flex-wrap:wrap;gap:12px}
+.znaczniki{position:absolute;inset:96px 28px 28px 28px;z-index:1;pointer-events:none}
+.znaczniki .reg{position:absolute;color:rgba(255,255,255,.75)}
+.znaczniki .reg:nth-child(1){top:0;right:0}.znaczniki .reg:nth-child(2){bottom:0;right:0}
+.hero .pasek{position:absolute;left:0;right:0;bottom:0;z-index:3}
+
+/* sekcje */
+section{padding:clamp(64px,9vw,120px) 0}
+.naglowek{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:40px}
+.naglowek p{max-width:30em;margin:0;color:var(--tekst)}
+.znak-sekcji{display:flex;align-items:center;gap:10px;margin-bottom:18px;color:var(--magenta)}
+
+/* wzory - karuzela */
+.karuzela{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,1fr);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:18px;scrollbar-width:thin;cursor:grab;-webkit-overflow-scrolling:touch}
+.karuzela.ciagnie{cursor:grabbing;scroll-snap-type:none}
+.karuzela::-webkit-scrollbar{height:6px}.karuzela::-webkit-scrollbar-thumb{background:var(--linia)}
+.karta{scroll-snap-align:start;background:#fff;border:1px solid var(--linia);display:flex;flex-direction:column;user-select:none}
+.karta .fot{position:relative;aspect-ratio:4/5;background:#fff;overflow:hidden;border-bottom:1px solid var(--linia)}
+.karta .fot img{width:100%;height:100%;object-fit:contain;pointer-events:none}
+.karta .fot.cover img{object-fit:cover}
+.karta .opis{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
+.karta h3{font-size:21px;margin-bottom:6px}
+.karta .rodzaj{font-size:15px;color:var(--tekst);margin:0 0 16px}
+.karta .dol{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.cena{font-weight:800;font-size:22px;font-stretch:80%}
+.cena s{font-weight:500;font-size:16px;color:#7A7E85;margin-left:6px}
+.promo{position:absolute;top:12px;left:12px;background:var(--magenta);color:#fff;font-weight:700;font-size:13px;padding:4px 10px}
+.dodaj{width:46px;height:46px;border:0;background:var(--ink);color:#fff;display:grid;place-items:center;cursor:pointer}
+.dodaj:hover{background:var(--magenta)}
+.dodaj svg{width:22px;height:22px}
+.wlasny{background:var(--magenta);color:#fff;border-color:var(--magenta)}
+.wlasny .fot{background:var(--magenta);border-color:rgba(255,255,255,.3);display:grid;place-items:center}
+.wlasny .fot svg{width:62%;height:auto}
+.wlasny .rodzaj{color:#FFE2F1}
+
+/* kreator - ciemna sekcja */
+.kreator{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.kreator .siatka{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,6vw,90px);align-items:center}
+.kreator .zdj{position:relative;aspect-ratio:1440/1700;overflow:hidden}
+.kreator .zdj img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.kreator .zdj .reg{position:absolute;color:#fff}
+.kreator .zdj .reg.a{top:14px;left:14px}.kreator .zdj .reg.b{bottom:14px;right:14px}
+.kreator h2 em{font-style:normal;color:var(--zolty)}
+.kreator .wstep{color:#C9CCD1;font-size:18px;margin:22px 0 34px;max-width:30em}
+.kroki{list-style:none;margin:0 0 36px;padding:0;counter-reset:k}
+.kroki li{counter-increment:k;display:grid;grid-template-columns:64px 1fr;gap:18px;padding:20px 0;border-top:1px solid #2E3036}
+.kroki li:last-child{border-bottom:1px solid #2E3036}
+.kroki li:before{content:"0" counter(k);font-weight:800;font-stretch:78%;font-size:40px;line-height:1;color:var(--magenta)}
+.kroki b{display:block;font-size:19px;margin-bottom:2px}
+.kroki span{color:#B9BDC3;font-size:16px}
+
+/* jakość */
+.jakosc{background:var(--szary)}
+.jakosc .siatka{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,90px);align-items:center}
+.jakosc .zdj{position:relative;background:#fff;aspect-ratio:1440/1700;overflow:hidden}
+.jakosc .zdj img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.cechy{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:34px;border-top:2px solid var(--ink)}
+.cecha{padding:22px 22px 22px 0;border-bottom:1px solid var(--linia)}
+.cecha:nth-child(odd){border-right:1px solid var(--linia)}
+.cecha:nth-child(even){padding-left:22px}
+.cecha strong{display:block;font-size:34px;font-stretch:78%;font-weight:800;line-height:1;margin-bottom:8px}
+.cecha strong i{font-style:normal;color:var(--magenta)}
+.cecha span{color:var(--tekst);font-size:16px}
+.jakosc .tekst p{color:var(--tekst);max-width:33em}
+
+/* kontakt */
+.kontakt .siatka{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,90px)}
+.dane{list-style:none;padding:0;margin:30px 0 0}
+.dane li{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--linia)}
+.dane li span{color:#6B6F76;font-size:15px}
+.dane a{font-weight:700;text-decoration:none}
+.dane a:hover{color:var(--magenta)}
+form{background:var(--szary);padding:clamp(24px,4vw,40px);border-top:6px solid var(--magenta)}
+form h3{margin-bottom:20px}
+label{display:block;font-weight:600;font-size:15px;margin-bottom:14px}
+input,textarea,select{display:block;width:100%;margin-top:6px;font:inherit;font-size:16px;padding:13px 14px;border:1px solid #C7CBD1;background:#fff;border-radius:0;color:var(--ink)}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--magenta);outline-offset:0;border-color:var(--magenta)}
+textarea{min-height:120px;resize:vertical}
+.dwa{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.info-form{margin:12px 0 0;font-size:15px;color:var(--magenta-ciemna);font-weight:600;min-height:1.4em}
+
+/* stopka */
+footer{background:var(--ink);color:#B4B8BE;font-size:15px}
+footer .wrap{padding-top:48px;padding-bottom:28px}
+.stopka-g{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;padding-bottom:32px;border-bottom:1px solid #2B2D33}
+footer .logo{color:#fff;font-size:30px;margin-bottom:12px}
+footer h4{color:#fff;font-size:16px;margin:0 0 10px}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin:0 0 6px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+.stopka-d{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:20px}
+
+/* znak Wylinki */
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+@media (max-width:1080px){
+  .nav .lnk{display:none}
+  .burger{display:block}
+  .menu-otw .nav .lnk{display:block}
+  .menu-otw .nav{position:fixed;inset:0;background:var(--ink);flex-direction:column;align-items:flex-start;justify-content:flex-start;padding:96px 24px 24px;gap:0;z-index:30}
+  .menu-otw .nav .lnk{font-size:30px;font-weight:800;font-stretch:78%;padding:14px 0;border-bottom:1px solid #2E3036;width:100%}
+  .menu-otw .burger{position:fixed;top:16px;right:14px;z-index:31}
+  .menu-otw .logo{position:fixed;top:0;left:20px;height:64px;z-index:31}
+  .menu-otw .nav .tel{margin-top:26px;font-size:20px}
+  .menu-otw .nav .tel span{display:inline}
+  .menu-otw .nav .kosz{margin-top:22px}
+  .menu-otw .burger span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+  .menu-otw .burger span:nth-child(2){opacity:0}
+  .menu-otw .burger span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+  .stopka-g{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .kreator .siatka,.jakosc .siatka,.kontakt .siatka{grid-template-columns:1fr}
+  .kreator .zdj{aspect-ratio:4/3}
+  .kreator .zdj img{object-position:50% 12%}
+  .jakosc .zdj{aspect-ratio:4/3;order:2}
+  .naglowek{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .top .wrap{height:64px}
+  .logo{font-size:29px}
+  .tel span{display:none}
+  .nav{gap:20px}
+  .top .wrap{padding-right:8px}
+  .hero{align-items:flex-end}
+  .hero:after{background:linear-gradient(0deg,rgba(10,10,12,.92) 0%,rgba(10,10,12,.78) 48%,rgba(10,10,12,.25) 78%,rgba(10,10,12,.45) 100%)}
+  .hero .wrap{padding-top:90px;padding-bottom:36px}
+  .hero h1{font-size:clamp(34px,10.4vw,46px)}
+  .hero .lead{margin:16px 0 24px}
+  .hero .akcje .btn{flex:1 1 100%}
+  .znaczniki{display:none}
+  .karuzela{grid-auto-columns:78%}
+  .cechy{grid-template-columns:1fr}
+  .cecha:nth-child(odd){border-right:0}
+  .cecha:nth-child(even){padding-left:0}
+  .dane li{grid-template-columns:96px 1fr}
+  .dwa{grid-template-columns:1fr}
+}
+@media (max-width:760px) and (max-height:700px){
+  .hero h1{font-size:33px}
+  .hero .lead{font-size:16px;margin:12px 0 24px;line-height:1.5}
+  .hero .wrap{padding-bottom:28px}
+  .btn{min-height:48px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="reg" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="6.5"/><path d="M12 0v24M0 12h24"/></g><circle cx="12" cy="12" r="2.6" fill="currentColor"/></symbol>
+</svg>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="Arsej - strona główna"><svg class="reg"><use href="#reg"/></svg>arsej</a>
+    <nav class="nav" aria-label="Menu główne">
+      <a class="lnk" href="#wzory">Sklep</a>
+      <a class="lnk" href="#kreator">Kreator koszulki</a>
+      <a class="lnk" href="#jakosc">Jakość</a>
+      <a class="lnk" href="#kontakt">Kontakt</a>
+      <a class="tel" href="tel:+48733003567"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>733 003 567</span></a>
+      <a class="kosz" href="#wzory" aria-label="Koszyk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h16l-1.2 12H5.2z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg><b id="licznik">0</b></a>
+    </nav>
+    <button class="burger" aria-label="Otwórz menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+  <picture>
+    <source media="(max-width: 760px)" srcset="img/hero-m-720.webp 720w, img/hero-m-1080.webp 1080w" sizes="100vw">
+    <img src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2600.webp 2600w" sizes="100vw" width="2600" height="1465" alt="Złożone koszulki w kolorach czerwonym i czarnym gotowe do nadruku" fetchpriority="high">
+  </picture>
+  <div class="znaczniki" aria-hidden="true"><svg class="reg"><use href="#reg"/></svg><svg class="reg"><use href="#reg"/></svg></div>
+  <div class="wrap">
+    <h1>Koszulki z nadrukiem z&nbsp;Kałuszyna. <em>Twój projekt, nasz&nbsp;druk.</em></h1>
+    <p class="lead">Wybierz gotowy wzór albo wgraj własną grafikę lub napis. Drukujemy na koszulkach 190 g, które nie kurczą się w praniu.</p>
+    <div class="akcje">
+      <a class="btn btn-m" href="#kreator">Zaprojektuj swoją koszulkę</a>
+      <a class="btn btn-o" href="#wzory">Zobacz gotowe wzory</a>
+    </div>
+  </div>
+  <div class="pasek" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+</section>
+
+<section id="wzory">
+  <div class="wrap">
+    <div class="naglowek">
+      <div>
+        <div class="znak-sekcji"><svg class="reg"><use href="#reg"/></svg></div>
+        <h2>Wzory z naszej pracowni</h2>
+      </div>
+      <p>Koszulki z hasłem dla wędkarza, dla dziecka albo na prezent. Każdy wzór możesz zamówić od ręki albo zmienić w kreatorze.</p>
+    </div>
+    <div class="karuzela" id="karuzela">
+      <article class="karta">
+        <div class="fot cover"><img src="img/ryby-480.webp" srcset="img/ryby-480.webp 480w, img/ryby-800.webp 800w" sizes="(max-width:760px) 78vw, 300px" width="480" height="640" loading="lazy" alt="Czarna koszulka z nadrukiem Keep Calm and go fishing"></div>
+        <div class="opis">
+          <h3>Koszulka dla wędkarza</h3>
+          <p class="rodzaj">Nadruk „Keep Calm and go fishing”</p>
+          <div class="dol"><span class="cena">40,00 zł</span><button class="dodaj" aria-label="Dodaj do koszyka"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button></div>
+        </div>
+      </article>
+      <article class="karta">
+        <div class="fot"><span class="promo">Promocja</span><img src="img/wszystko-jedno-480.webp" srcset="img/wszystko-jedno-480.webp 480w, img/wszystko-jedno-800.webp 800w" sizes="(max-width:760px) 78vw, 300px" width="480" height="288" loading="lazy" alt="Grafika na koszulkę dziecięcą Wszystko jedno"></div>
+        <div class="opis">
+          <h3>Koszulka dziecięca</h3>
+          <p class="rodzaj">Wzór „Wszystko jedno”</p>
+          <div class="dol"><span class="cena">40,00 zł<s>45,00 zł</s></span><button class="dodaj" aria-label="Dodaj do koszyka"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button></div>
+        </div>
+      </article>
+      <article class="karta">
+        <div class="fot"><img src="img/tu-i-teraz-480.webp" srcset="img/tu-i-teraz-480.webp 480w, img/tu-i-teraz-800.webp 800w" sizes="(max-width:760px) 78vw, 300px" width="480" height="614" loading="lazy" alt="Grafitowa koszulka z nadrukiem Tu i teraz"></div>
+        <div class="opis">
+          <h3>Tu i teraz</h3>
+          <p class="rodzaj">Grafitowa koszulka, biały nadruk</p>
+          <div class="dol"><span class="rodzaj" style="margin:0">Wzór do zamówienia</span><button class="dodaj" aria-label="Dodaj do koszyka"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button></div>
+        </div>
+      </article>
+      <article class="karta">
+        <div class="fot"><img src="img/no-limits-480.webp" srcset="img/no-limits-480.webp 480w, img/no-limits-800.webp 800w" sizes="(max-width:760px) 78vw, 300px" width="480" height="491" loading="lazy" alt="Biała koszulka z kolorowym nadrukiem No limits"></div>
+        <div class="opis">
+          <h3>No limits</h3>
+          <p class="rodzaj">Biała koszulka, nadruk w pełnym kolorze</p>
+          <div class="dol"><span class="rodzaj" style="margin:0">Wzór do zamówienia</span><button class="dodaj" aria-label="Dodaj do koszyka"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button></div>
+        </div>
+      </article>
+      <article class="karta wlasny">
+        <div class="fot" aria-hidden="true"><svg viewBox="0 0 120 110" fill="none" stroke="#fff" stroke-width="3"><path d="M40 8 22 14 6 34l16 12 8-8v64h60V38l8 8 16-12-16-20-18-6c-2 8-10 13-20 13S42 16 40 8z" stroke-linejoin="round"/><g stroke-width="2"><circle cx="60" cy="62" r="11"/><path d="M60 44v36M42 62h36"/></g></svg></div>
+        <div class="opis">
+          <h3>Twój własny wzór</h3>
+          <p class="rodzaj">Grafika, zdjęcie albo napis. Ty projektujesz, my drukujemy.</p>
+          <div class="dol"><a class="btn btn-o" href="#kreator" style="min-height:46px;padding:0 18px;font-size:16px">Otwórz kreator</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="kreator" id="kreator">
+  <div class="wrap siatka">
+    <div class="zdj">
+      <img src="img/ryby-model-800.webp" srcset="img/ryby-model-480.webp 480w, img/ryby-model-800.webp 800w, img/ryby-model-1200.webp 1200w" sizes="(max-width:860px) 100vw, 600px" width="800" height="1144" loading="lazy" alt="Mężczyzna nad morzem w czarnej koszulce z nadrukiem dla wędkarza">
+      <svg class="reg a" aria-hidden="true"><use href="#reg"/></svg><svg class="reg b" aria-hidden="true"><use href="#reg"/></svg>
+    </div>
+    <div>
+      <div class="znak-sekcji"><svg class="reg"><use href="#reg"/></svg></div>
+      <h2>Masz pomysł na koszulkę? <em>Zaprojektuj ją sam.</em></h2>
+      <p class="wstep">W kreatorze układasz nadruk na koszulce i od razu widzisz, jak będzie wyglądać. Nie trzeba znać programów graficznych.</p>
+      <ol class="kroki">
+        <li><div><b>Wgrywasz grafikę albo wpisujesz tekst</b><span>Logo, zdjęcie, rysunek dziecka, hasło na wieczór panieński.</span></div></li>
+        <li><div><b>Wybierasz koszulkę, kolor i rozmiar</b><span>Ustawiasz wielkość i miejsce nadruku: przód, plecy.</span></div></li>
+        <li><div><b>Sprawdzasz podgląd i zamawiasz</b><span>Zamawiasz koszulkę z gotowym, sprawdzonym projektem.</span></div></li>
+      </ol>
+      <a class="btn btn-m" href="#kontakt">Zacznij projektować</a>
+    </div>
+  </div>
+</section>
+
+<section class="jakosc" id="jakosc">
+  <div class="wrap siatka">
+    <div class="tekst">
+      <div class="znak-sekcji"><svg class="reg"><use href="#reg"/></svg></div>
+      <h2>Koszulka, która przetrwa pranie</h2>
+      <p style="margin-top:22px">Nadruk jest tak dobry, jak koszulka, na której powstaje. Dlatego wybieramy grubszą bawełnę i drukujemy na nowych maszynach, żeby kolory były żywe i ostre także po wielu praniach.</p>
+      <div class="cechy">
+        <div class="cecha"><strong>190<i> g</i></strong><span>gramatura koszulki</span></div>
+        <div class="cecha"><strong>Bez kurczenia</strong><span>koszulka nie kurczy się i nie rozciąga w praniu</span></div>
+        <div class="cecha"><strong>Prosty krój</strong><span>modny fason, który pasuje każdemu</span></div>
+        <div class="cecha"><strong>Ostre kolory</strong><span>nadruk z nowych maszyn, trwały po wielu praniach</span></div>
+      </div>
+    </div>
+    <div class="zdj">
+      <img src="img/ryby-800.webp" srcset="img/ryby-480.webp 480w, img/ryby-800.webp 800w, img/ryby-1200.webp 1200w" sizes="(max-width:860px) 100vw, 640px" width="800" height="1067" loading="lazy" alt="Czarna koszulka z nadrukiem na sylwetce z rękami za plecami">
+    </div>
+  </div>
+</section>
+
+<section class="kontakt" id="kontakt">
+  <div class="wrap siatka">
+    <div>
+      <div class="znak-sekcji"><svg class="reg"><use href="#reg"/></svg></div>
+      <h2>Zapytaj o nadruk</h2>
+      <p style="margin-top:22px;color:var(--tekst);max-width:30em">Większe zamówienie dla firmy, drużyny albo na imprezę? Napisz, ile sztuk potrzebujesz i co ma się znaleźć na koszulce.</p>
+      <ul class="dane">
+        <li><span>Adres</span><div>ul. Zamojska 1<br>05-310 Kałuszyn</div></li>
+        <li><span>Telefon</span><a href="tel:+48733003567">+48 733 003 567</a></li>
+        <li><span>E-mail</span><a href="mailto:info@arsej.pl">info@arsej.pl</a></li>
+        <li><span>Godziny</span><div>poniedziałek - piątek, 10:00 - 14:00<br>sobota i niedziela nieczynne</div></li>
+      </ul>
+    </div>
+    <form id="formularz" novalidate>
+      <h3>Wiadomość do pracowni</h3>
+      <div class="dwa">
+        <label>Imię<input name="imie" autocomplete="given-name"></label>
+        <label>Telefon lub e-mail<input name="kontakt" autocomplete="email"></label>
+      </div>
+      <label>Czego potrzebujesz?
+        <select name="temat"><option>Koszulki z własnym projektem</option><option>Zamówienie dla firmy lub drużyny</option><option>Pytanie o gotowy wzór</option></select>
+      </label>
+      <label>Wiadomość<textarea name="tresc" placeholder="Np. 20 czarnych koszulek z logo na piersi, rozmiary M-XL"></textarea></label>
+      <button class="btn btn-c" type="submit">Wyślij zapytanie</button>
+      <p class="info-form" id="info-form" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="pasek" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <div class="stopka-g">
+      <div>
+        <a class="logo" href="./"><svg class="reg"><use href="#reg"/></svg>arsej</a>
+        <p>Koszulki z nadrukiem i kreator własnych projektów.<br>ul. Zamojska 1, 05-310 Kałuszyn</p>
+      </div>
+      <div><h4>Sklep</h4><ul><li><a href="#wzory">Gotowe wzory</a></li><li><a href="#kreator">Kreator koszulki</a></li><li><a href="#jakosc">Jakość koszulek</a></li></ul></div>
+      <div><h4>Zakupy</h4><ul><li><a href="#kontakt">Dostawa i płatności</a></li><li><a href="#kontakt">Regulamin</a></li><li><a href="#kontakt">Polityka prywatności</a></li></ul></div>
+      <div><h4>Kontakt</h4><ul><li><a href="tel:+48733003567">+48 733 003 567</a></li><li><a href="mailto:info@arsej.pl">info@arsej.pl</a></li><li>pn - pt 10:00 - 14:00</li></ul></div>
+    </div>
+    <div class="stopka-d">
+      <span>© 2026 Arsej</span>
+      <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=arsej.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var top=document.getElementById('top'),b=top.querySelector('.burger');
+  b.addEventListener('click',function(){var o=top.classList.toggle('menu-otw');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Zamknij menu':'Otwórz menu');document.body.style.overflow=o?'hidden':''});
+  top.querySelectorAll('.nav .lnk').forEach(function(a){a.addEventListener('click',function(){top.classList.remove('menu-otw');document.body.style.overflow='';b.setAttribute('aria-expanded','false')})});
+  // karuzela: przeciąganie myszą
+  var k=document.getElementById('karuzela'),x0=0,s0=0,ciag=false,ruch=0;
+  k.addEventListener('mousedown',function(e){ciag=true;ruch=0;x0=e.pageX;s0=k.scrollLeft;k.classList.add('ciagnie')});
+  window.addEventListener('mousemove',function(e){if(!ciag)return;ruch=Math.abs(e.pageX-x0);k.scrollLeft=s0-(e.pageX-x0)});
+  window.addEventListener('mouseup',function(){if(!ciag)return;ciag=false;k.classList.remove('ciagnie')});
+  k.addEventListener('click',function(e){if(ruch>6){e.preventDefault();e.stopPropagation()}},true);
+  // koszyk pokazowy
+  var n=0,l=document.getElementById('licznik');
+  document.querySelectorAll('.dodaj').forEach(function(btn){btn.addEventListener('click',function(){n++;l.textContent=n})});
+  // formularz pokazowy
+  document.getElementById('formularz').addEventListener('submit',function(e){e.preventDefault();document.getElementById('info-form').textContent='To podgląd strony: formularz zacznie wysyłać wiadomości na docelowej stronie.'});
+})();
+</script>
+</body>
+</html>
